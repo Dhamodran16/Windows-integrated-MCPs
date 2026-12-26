@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (if created later)
+venv/
+.venv/
+
+# Bundled FFmpeg binaries
+ffmpeg-8.1.2-essentials_build/
+ffmpeg-*/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
